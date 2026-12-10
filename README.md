@@ -3,6 +3,12 @@
 Gráfico horizontal (1920×1080, fondo transparente) para el widget **Web** de PRISM.
 URL fija: https://omnijulio.github.io/directo1/
 
+## Premios Evolución · Fundación Atapuerca (10/12/2026)
+
+Horizontal: https://omnijulio.github.io/directo1/premios-evolucion.html · Vertical: https://omnijulio.github.io/directo1/premios-evolucion-vertical.html · contenido en `config-premios-evolucion.json` (escala 0.7).
+
+S. M. la Reina Doña Sofía preside la entrega del II Premio Emiliano Aguirre (a ella misma) y de los IX Premios Evolución: Ignacio Sánchez Galán (Valores Humanos) y Carlo Peretto (Labor Científica). Museo de la Evolución Humana, 12:30 h. Espera con cuenta atrás hasta las 12:15, previa hasta las 12:30, directo hasta las 15:00. Informa Julio García.
+
 ## Layout de baloncesto con dos cámaras
 
 Página independiente: https://omnijulio.github.io/directo1/baloncesto-2camaras.html. Enlace fijo del San Pablo–Rigas Zelli: https://omnijulio.github.io/directo1/baloncesto-2camaras.html?partido=20260065.
